@@ -1,2 +1,5 @@
 # danteswork-site
-Professional portfolio and IT services website for DantesWork.
+Professional portfolio showcasing IT Infrastructure, Technical Support, Systems Administration and Technology Services.
+
+Website:
+https://danteswork.com
